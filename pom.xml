@@ -76,8 +76,8 @@
 		<timestamp>${maven.build.timestamp}</timestamp>
 		<maven.build.timestamp.format>yyyyMMddHHmmss</maven.build.timestamp.format>
 
-		<epsilon-runtime-version>2.8.0.20260312_044533_9e4fdaca_develop</epsilon-runtime-version>
-		<epsilon-runtime-eclipse-version>2.8.0.20260312_044849_4792675f_develop</epsilon-runtime-eclipse-version>
+		<epsilon-runtime-version>2.8.0.20261209_042006_2a7aee8b_develop</epsilon-runtime-version>
+		<epsilon-runtime-eclipse-version>2.8.0.20261209_042252_d86fd2b6_develop</epsilon-runtime-eclipse-version>
 
 		<src.dir>src/main</src.dir>
 
@@ -86,9 +86,9 @@
 		<tycho-version>4.0.13</tycho-version>
 		<jackson-version>2.17.2</jackson-version>
 
-		<emf-genmodel-generator-version>1.1.1.20260311_102906_f74e81b5_develop</emf-genmodel-generator-version>
-		<judo-genmodel-generator-version>1.1.2.20260312_044532_2c69d4ce_develop</judo-genmodel-generator-version>
-		<judo-epp-common-version>4.35.0.20260311_104305_9e9af70d_develop</judo-epp-common-version>
+		<emf-genmodel-generator-version>1.1.1.20261208_193727_2bbc65a3_develop</emf-genmodel-generator-version>
+		<judo-genmodel-generator-version>1.1.2.20261209_041835_55e7e0cc_develop</judo-genmodel-generator-version>
+		<judo-epp-common-version>4.35.0.20261208_191306_443458da_develop</judo-epp-common-version>
 
 		<xtext-version>2.39.0</xtext-version>
 		<emf-mwe2-launch-version>2.13.0</emf-mwe2-launch-version>
@@ -103,13 +103,13 @@
 		<karaf-version>4.4.7</karaf-version>
 		<cxf-version>3.4.4</cxf-version>
 
-		<osgi-utils-version>1.1.1.20260312_044531_b5e27500_develop</osgi-utils-version>
-		<karaf-features-version>2.0.2.20260311_090833_f7f05880_develop</karaf-features-version>
+		<osgi-utils-version>1.1.1.20261209_041840_5061c55b_develop</osgi-utils-version>
+		<karaf-features-version>2.0.2.20261208_195319_2eb046dc_develop</karaf-features-version>
 		<pax-exam-version>4.13.5</pax-exam-version>
 
 		<!-- Judo Zeta Validation Framework -->
 		<!-- NOTE: judo-zeta-version requires judo-zeta to be built/installed locally first -->
-		<judo-zeta-version>1.0.0.20261127_083813_19e56314_develop</judo-zeta-version>
+		<judo-zeta-version>1.0.0.20261209_042029_a5de5708_develop</judo-zeta-version>
 
 		<!-- Define overridable properties for tycho-surefire-plugin -->
 		<platformSystemProperties />
