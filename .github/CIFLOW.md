@@ -132,7 +132,6 @@ flowchart TD
 |----------|---------|
 | `bump-version.yml` | Bumps version on release branches |
 | `create-release-tagged.yml` | Creates releases from tags |
-| `build-dependabot.yml` | Handles Dependabot PRs |
 | `jira-description-to-pr.yml` | Copies JIRA ticket descriptions into PR bodies |
 | `delete-old-draft-releases.yml` | Cleans up draft releases |
 | `sync-labels.yml` | Synchronizes issue labels |
