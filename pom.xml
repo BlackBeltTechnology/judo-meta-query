@@ -103,13 +103,13 @@
 		<karaf-version>4.4.7</karaf-version>
 		<cxf-version>3.4.4</cxf-version>
 
-		<osgi-utils-version>1.1.1.20261228_084329_eac84d4a_develop</osgi-utils-version>
+		<osgi-utils-version>1.1.1.20261228_151105_bdf43498_develop</osgi-utils-version>
 		<karaf-features-version>2.0.2.20261227_234101_a1961fe9_develop</karaf-features-version>
 		<pax-exam-version>4.13.5</pax-exam-version>
 
 		<!-- Judo Zeta Validation Framework -->
 		<!-- NOTE: judo-zeta-version requires judo-zeta to be built/installed locally first -->
-		<judo-zeta-version>1.0.0.20261228_084525_9deb402f_develop</judo-zeta-version>
+		<judo-zeta-version>1.0.0.20261228_161428_17f7c86b_develop</judo-zeta-version>
 
 		<!-- Define overridable properties for tycho-surefire-plugin -->
 		<platformSystemProperties />
