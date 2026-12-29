@@ -109,7 +109,7 @@
 
 		<!-- Judo Zeta Validation Framework -->
 		<!-- NOTE: judo-zeta-version requires judo-zeta to be built/installed locally first -->
-		<judo-zeta-version>1.0.0.20261228_161428_17f7c86b_develop</judo-zeta-version>
+		<judo-zeta-version>1.0.0.20261229_015119_b02a7b54_develop</judo-zeta-version>
 
 		<!-- Define overridable properties for tycho-surefire-plugin -->
 		<platformSystemProperties />
