@@ -103,9 +103,9 @@ mvn clean install -P update-category-versions -f site/pom.xml
 - **Xtext 2.39.0 / MWE2** — code generation workflows
 - **OSGi** — `osgi.core` 7.0.0, `osgi.cmpn` 7.0.0
 - **Tycho 4.0.13** — Eclipse plugin building, version management, P2 metadata
-- **JUnit Jupiter 5.9.1** · **Pax Exam 4.13.5** (Karaf 4.4.7) · **JaCoCo 0.8.12**
+- **JUnit Jupiter 5.9.1** · **Pax Exam 4.13.5** (Karaf 4.4.7) · **JaCoCo 0.8.16**
 - **SLF4J 2.0.16 + Logback 1.5.12** — logging
-- **Lombok 1.18.34** — non-Eclipse modules only (Tycho incompatibility)
+- **Lombok 1.18.48** — non-Eclipse modules only (Tycho incompatibility)
 
 ## Architecture pointers
 
