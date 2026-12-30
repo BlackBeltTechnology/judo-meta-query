@@ -36,7 +36,7 @@ This project is a multi-module Maven build that uses **Tycho** for Eclipse integ
 | Module | Type | Description |
 |--------|------|-------------|
 | `osgi/` | bundle | Repackages the model with additional OSGi services/metadata for use in transformation pipelines outside Eclipse |
-| `osgi-itest/` | jar | Integration tests using Pax Exam with a Karaf 4.4.7 container |
+| `osgi-itest/` | jar | Integration tests using Pax Exam with a Karaf 4.5.1 container |
 
 ## Build Lifecycle
 
