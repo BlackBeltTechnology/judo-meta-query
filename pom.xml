@@ -100,8 +100,8 @@
 		<lombok-version>1.18.48</lombok-version>
 
 		<!-- Pax exam dependencies -->
-		<karaf-version>4.4.7</karaf-version>
-		<cxf-version>3.4.4</cxf-version>
+		<karaf-version>4.5.1</karaf-version>
+		<cxf-version>4.2.5</cxf-version>
 
 		<osgi-utils-version>1.1.1.20261228_151105_bdf43498_develop</osgi-utils-version>
 		<karaf-features-version>3.0.0.20261230_212801_985f6aff_feature_JNG_6548_Karaf45Jakarta</karaf-features-version>

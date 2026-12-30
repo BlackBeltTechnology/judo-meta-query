@@ -47,7 +47,7 @@ Every submodule shares the artifactId prefix `hu.blackbelt.judo.meta.query`.
 | `model` | `eclipse-plugin` | The metamodel itself: `model/query.ecore` + `query.genmodel`, the `src/workflow/generateModel.mwe2` generation pipeline, the generated EMF code under `src-gen/`, the hand-written `runtime`/`validation` Java, the EVL rule set, `plugin.xml` and the OSGi `MANIFEST.MF`. Everything else in the reactor packages or verifies this one artifact. |
 | `model-test` | `jar` | JUnit 5 verification of the shipped metamodel — load/save round-trips, builder API, EVL validation wiring and a validation performance guard. Test-only; not deployed as a consumable API. |
 | `osgi` | `bundle` (maven-bundle-plugin) | Repackages the Eclipse-plugin metamodel as a plain OSGi bundle with Declarative Services metadata, so non-Eclipse (Karaf/runtime) containers can consume the model without P2. |
-| `osgi-itest` | `jar` | Pax Exam 4.13.5 + Karaf 4.4.7 integration tests that provision the `osgi` bundle in a real container and assert the bundle actually resolves and registers its services. |
+| `osgi-itest` | `jar` | Pax Exam 4.13.5 + Karaf 4.5.1 integration tests that provision the `osgi` bundle in a real container and assert the bundle actually resolves and registers its services. |
 | `feature` | `eclipse-feature` | Packaging-only: the Eclipse feature descriptor that groups the `model` plugin (and its dependencies) into one installable unit. No source. |
 | `site` | `eclipse-repository` | Packaging-only: builds the P2 update site from `feature`, i.e. the artifact an Eclipse IDE user actually points at to install metamodel editor support. |
 
@@ -103,7 +103,7 @@ mvn clean install -P update-category-versions -f site/pom.xml
 - **Xtext 2.39.0 / MWE2** — code generation workflows
 - **OSGi** — `osgi.core` 7.0.0, `osgi.cmpn` 7.0.0
 - **Tycho 4.0.13** — Eclipse plugin building, version management, P2 metadata
-- **JUnit Jupiter 5.9.1** · **Pax Exam 4.13.5** (Karaf 4.4.7) · **JaCoCo 0.8.16**
+- **JUnit Jupiter 5.9.1** · **Pax Exam 4.13.5** (Karaf 4.5.1) · **JaCoCo 0.8.16**
 - **SLF4J 2.0.16 + Logback 1.5.12** — logging
 - **Lombok 1.18.48** — non-Eclipse modules only (Tycho incompatibility)
 
