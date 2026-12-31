@@ -66,3 +66,6 @@ wercker.env
 .pi/dashboard/
 .pi/memory/
 .pi/**/*.log
+
+# Written by a test
+/model-test/urn:Query.model
