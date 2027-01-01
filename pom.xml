@@ -76,8 +76,8 @@
 		<timestamp>${maven.build.timestamp}</timestamp>
 		<maven.build.timestamp.format>yyyyMMddHHmmss</maven.build.timestamp.format>
 
-		<epsilon-runtime-version>2.8.0.20261231_221524_e5af1ba5_develop</epsilon-runtime-version>
-		<epsilon-runtime-eclipse-version>2.8.0.20261231_221858_eb32c9c7_develop</epsilon-runtime-eclipse-version>
+		<epsilon-runtime-version>2.8.0.20270101_174815_6ee819a2_develop</epsilon-runtime-version>
+		<epsilon-runtime-eclipse-version>2.8.0.20270101_175140_0af84ebb_develop</epsilon-runtime-eclipse-version>
 
 		<src.dir>src/main</src.dir>
 
@@ -103,13 +103,13 @@
 		<karaf-version>4.5.1</karaf-version>
 		<cxf-version>4.2.5</cxf-version>
 
-		<osgi-utils-version>1.1.1.20261231_221523_0816c6df_develop</osgi-utils-version>
-		<karaf-features-version>3.0.0.20261231_215728_de61ea01_develop</karaf-features-version>
+		<osgi-utils-version>1.1.1.20270101_174757_3957e837_develop</osgi-utils-version>
+		<karaf-features-version>3.0.0.20270101_161124_e22645e5_develop</karaf-features-version>
 		<pax-exam-version>4.13.5</pax-exam-version>
 
 		<!-- Judo Zeta Validation Framework -->
 		<!-- NOTE: judo-zeta-version requires judo-zeta to be built/installed locally first -->
-		<judo-zeta-version>1.0.0.20261231_221738_5f7f3594_develop</judo-zeta-version>
+		<judo-zeta-version>1.0.0.20270101_175005_26026f48_develop</judo-zeta-version>
 
 		<!-- Define overridable properties for tycho-surefire-plugin -->
 		<platformSystemProperties />
