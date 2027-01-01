@@ -21,7 +21,7 @@ This is not an SQL model, but a model representing transformation logic for Expr
 - **Tycho** 4.0.13 - Eclipse plugin build
 
 ### Runtime
-- **Apache Karaf** 4.4.7 - OSGi container
+- **Apache Karaf** 4.5.1 - OSGi container
 - **Apache Felix** 6.0.0 - OSGi bundle plugin
 
 ### Build & Testing

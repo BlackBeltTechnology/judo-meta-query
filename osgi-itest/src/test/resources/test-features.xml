@@ -24,7 +24,6 @@
           xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
           xsi:schemaLocation="http://karaf.apache.org/xmlns/features/v1.5.0 http://karaf.apache.org/xmlns/features/v1.5.0">
 
-    <repository>mvn:org.apache.cxf.karaf/apache-cxf/${cxf-version}/xml/features</repository>
     <repository>mvn:hu.blackbelt.epsilon/features/${epsilon-runtime-version}/xml/features</repository>
     <repository>mvn:hu.blackbelt.osgi.utils/features/${osgi-utils-version}/xml/features</repository>
     <repository>mvn:hu.blackbelt.karaf.features/google-features/${karaf-features-version}/xml/features</repository>
@@ -47,9 +46,6 @@
         <feature>osgi-utils</feature>
         <feature>tinybundles</feature>
         <feature>epsilon-runtime</feature>
-        <feature>cxf-jaxrs</feature>
-        <feature>cxf-jackson</feature>
-        <feature>cxf-rs-description-swagger2</feature>
     </feature>
 
 </features>
